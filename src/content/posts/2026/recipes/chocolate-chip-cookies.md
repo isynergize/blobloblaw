@@ -38,7 +38,7 @@ nutrition:
   sugarContent: "12g"
   proteinContent: "2g"
 images:
-  - src: "https://picsum.photos/seed/card1/400/500"
+  - src: "https://picsum.photos/seed/card21/400/500"
     orientation: portrait
   - src: "https://picsum.photos/seed/card2/600/400"
     orientation: landscape
